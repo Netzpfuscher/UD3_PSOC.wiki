@@ -7,19 +7,19 @@
 * **ct3_burden**<br>The burden resistance of the secondary current transformer [ohms x 10]
 * **ct3_ratio**<br>The ratio of the secondary current transformer
 * **ip_addr**<br>Not used
-* **lead_time**<br>The switching lead time in ns
-* **max_qcw_current**<br>The current trippoint for QCW operation
+* **lead_time**<br>The switching lead time in [ns]
+* **max_qcw_current**<br>The current trippoint for QCW operation [A]
 * **max_qcw_duty**<br>The maximum duty cycle in QCW operation [1=0.1% 10=1%]
 * **max_qcw_pw**<br>The maximum pulse length in QCW operation [µs x 10]
-* **max_tr_current**<br>
-* **max_tr_duty**<br>
-* **max_tr_prf**<br>
-* **max_tr_pw**<br>
-* **min_tr_current**<br>
-* **offtime**<br>
+* **max_tr_current**<br>The current trippoint for transient operation [A]
+* **max_tr_duty**<br>The maximum duty cycle in transient operation (not used for MIDI) [1=0.1% 10=1%]
+* **max_tr_prf**<br>The maximum transient mode frequency (not yet used for MIDI) [Hz]
+* **max_tr_pw**<br>The maximum pulse length in transient mode [µs]
+* **min_tr_current**<br>The minimal current in transient and MIDI mode. [A]
+* **offtime**<br>The minimal offtime between two MIDI pulses. [µs]
 * **ps_scheme**<br>
-* **pw**<br>
-* **pwd**<br>
+* **pw**<br>The pulse length in transient and MIDI mode. [µs]
+* **pwd**<br>The delay between pulses in transient mode [µs]
 * **qcw_ramp**<br>
 * **qcw_repeat**<br>
 * **slr_fswitch**<br>
