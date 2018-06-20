@@ -6,7 +6,7 @@ Tools needed to get it running:
 * Putty or Teslaterm
 * USB or UART (5V) connection to UD3
 
-The firmware interprets text commands and MIDI-Messages on the UART.
+The firmware interprets text commands and MIDI-Messages on the UART.<br><br>
 Frame for watchdog reset: 0xF0 0xF0 0xF0
 
 
